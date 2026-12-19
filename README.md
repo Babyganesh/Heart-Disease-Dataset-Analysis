@@ -18,10 +18,8 @@ The project analyzes key numerical features such as **Age, Cholesterol (Chol), a
 
 - Python
 - Pandas
-- NumPy
 - Matplotlib
-- Seaborn
-- Jupyter Notebook
+- vs code
 
 ##  Key Analysis
 
